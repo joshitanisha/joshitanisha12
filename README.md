@@ -1,12 +1,16 @@
+
+
+# Tanisha Mohan Joshi
+
+### Computer Engineering | Software Development | Artificial Intelligence & Machine Learning
+
 ## About Me
 
 I am a Computer Engineering undergraduate at Pune Institute of Computer Technology (PICT), specializing in Artificial Intelligence and Machine Learning.
 
-I have experience working across software development, backend engineering, and AI-driven applications through internships and hands-on projects.
+With experience in software development and AI/ML engineering, I enjoy building scalable applications, developing intelligent systems, and exploring practical applications of emerging technologies.
 
-My technical interests include building scalable applications, developing intelligent systems, and exploring the practical applications of Generative AI and Large Language Models.
-
-I enjoy solving problems, learning emerging technologies, and building solutions that bridge software engineering and artificial intelligence.
+My interests lie in backend engineering, full-stack development, Generative AI, and Large Language Models. I am passionate about continuous learning, problem-solving, and developing technology-driven solutions.
 
 ## Technical Skills
 
